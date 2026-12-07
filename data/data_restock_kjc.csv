@@ -1,0 +1,155 @@
+id,nama_barang,nama_kategori,stok,total_terjual,frekuensi_transaksi,total_nilai_penjualan
+8,AMD Athlon 3000G Tray,Processor / CPU,6,0,0,0
+10,AMD Ryzen 3 3200G Tray,Processor / CPU,12,2,2,2300000
+3,AMD Ryzen 5 5600 Tray,Processor / CPU,15,0,0,0
+4,AMD Ryzen 7 5700X Box,Processor / CPU,12,0,0,0
+6,AMD Ryzen 9 5900X Tray,Processor / CPU,5,0,0,0
+138,Adapter Charger Laptop Universal,Charger / Adapter Laptop Asus,4,0,0,0
+136,Baterai Laptop Asus Original,Baterai Laptop Original,12,0,0,0
+137,Baterai Laptop Lenovo OEM,Baterai Laptop OEM,10,0,0,0
+150,Bluetooth Dongle USB 5.0,WiFi Adapter USB / PCIe,30,0,0,0
+106,CPU Cooler Standard Intel/AMD,CPU Cooler / Heatsink,25,0,0,0
+104,CPU Cooler Tower 4 Heatpipe,CPU Cooler / Heatsink,16,0,0,0
+99,Casing PC Bekas / Seken,Casing Komputer,9,0,0,0
+98,Casing PC Dual Chamber White,Casing Komputer,6,0,0,0
+96,Casing PC Full Tower Gaming,Casing Komputer,4,0,0,0
+91,Casing PC Gaming ATX RGB,Casing Komputer,10,1,1,450000
+97,Casing PC Micro-ATX Mesh,Casing Komputer,12,0,0,0
+93,Casing PC Mini ITX Compact,Casing Komputer,5,0,0,0
+100,Casing PC Open Frame Test Bench,Casing Komputer,3,0,0,0
+92,Casing PC Standar Kantor,Casing Komputer,0,2,2,5600000
+95,Casing PC Tanpa PSU Office,Casing Komputer,18,0,0,0
+94,Casing PC Tempered Glass 4 Fan,Casing Komputer,12,2,2,1240000
+141,Charger Laptop Acer 19V 2.37A,Charger / Adapter Laptop HP,15,0,0,0
+139,Charger Laptop Asus 19V 3.42A,Charger / Adapter Laptop Lenovo,14,0,0,0
+142,Charger Laptop HP Blue Tip,Converter HDMI to VGA,11,0,0,0
+140,Charger Laptop Lenovo Round Tip,Charger / Adapter Laptop Acer,12,0,0,0
+149,Cleaning Kit Pembersih Laptop/PC,Bluetooth Dongle USB,35,0,0,0
+143,Converter HDMI to VGA Adapter,USB Hub / Type-C Hub,25,0,0,0
+120,Earphone Bass Stereo,Earphone / Handsfree,60,0,0,0
+103,Fan Case 3-in-1 Kit with Remote,Kipas Pendingin (Fan Case),15,0,0,0
+102,Fan Case LED Blue 12cm,Kipas Pendingin (Fan Case),30,0,0,0
+101,Fan Case RGB 12cm Single,Kipas Pendingin (Fan Case),50,0,0,0
+123,Flashdisk 32GB USB 3.0,Flashdisk USB,55,0,0,0
+124,Flashdisk 64GB USB 3.1,Flashdisk USB,45,0,0,0
+49,"HDD 160GB Internal PC 3.5""",Hard Disk Internal (HDD),12,0,0,0
+45,"HDD 1TB Internal Laptop 2.5""",Hard Disk Internal (HDD),12,0,0,0
+42,"HDD 1TB Internal PC 3.5""",Hard Disk Internal (HDD),22,0,0,0
+48,"HDD 250GB Internal PC 3.5""",Hard Disk Internal (HDD),8,0,0,0
+43,"HDD 2TB Internal PC 3.5""",Hard Disk Internal (HDD),14,0,0,0
+46,"HDD 3TB Internal PC 3.5""",Hard Disk Internal (HDD),6,0,0,0
+47,HDD 4TB Internal PC Surveillance,Hard Disk Internal (HDD),5,0,0,0
+44,"HDD 500GB Internal Laptop 2.5""",Hard Disk Internal (HDD),5,5,3,1350000
+41,"HDD 500GB Internal PC 3.5""",Hard Disk Internal (HDD),3,0,0,0
+50,HDD 6TB Internal NAS Enterprise,Hard Disk Internal (HDD),0,2,2,5219772
+127,Hard Disk Eksternal 1TB USB 3.0,External Hard Drive,15,0,0,0
+118,Headset Gaming 7.1 Surround,Headset Gaming,18,0,0,0
+119,Headset Office Single Jack,Headset Gaming,20,0,0,0
+7,Intel Celeron G6900 Box,Processor / CPU,20,0,0,0
+1,Intel Core i3-12100F Tray,Processor / CPU,25,0,0,0
+2,Intel Core i5-12400F Box,Processor / CPU,18,0,0,0
+5,Intel Core i7-12700K Box,Processor / CPU,8,0,0,0
+9,Intel Core i9-13900K Box,Processor / CPU,3,0,0,0
+134,Kabel Data SATA HDD/SSD,Kabel SATA,50,0,0,0
+132,Kabel DisplayPort 1.8 Meter,Kabel DisplayPort,15,0,0,0
+130,Kabel HDMI 1.5 Meter High Speed,Kabel HDMI,45,0,0,0
+133,Kabel Power CPU / Kettle Cord,Kabel Power CPU,30,0,0,0
+129,Kabel UTP LAN Cat6 10 Meter,Kabel UTP / LAN,25,0,0,0
+131,Kabel VGA to VGA 1.5 Meter,Kabel VGA / DVI,5,0,0,0
+111,Keyboard Gaming Mechanical RGB,Keyboard Gaming,22,0,0,0
+112,Keyboard Gaming Membrane LED,Keyboard Gaming,19,1,1,130000
+113,Keyboard USB Standar Kantor,Keyboard Standar,30,0,0,0
+114,Keyboard Wireless Slim Combo,Keyboard Standar,18,0,0,0
+105,Liquid Cooler AIO 240mm RGB,CPU Cooler / Heatsink,7,0,0,0
+125,MicroSD Card 32GB Class 10,Memory Card (MicroSD),50,0,0,0
+126,MicroSD Card 64GB Class 10,Memory Card (MicroSD),40,0,0,0
+109,Monitor Curved 27 Inch 144Hz,Monitor / Layar PC,5,0,0,0
+108,Monitor Gaming 24 Inch 165Hz,Monitor / Layar PC,9,0,0,0
+110,Monitor LED 19 Inch Office,Monitor / Layar PC,8,0,0,0
+107,Monitor LED 22 Inch Full HD,Monitor / Layar PC,12,0,0,0
+16,Motherboard A520M S2H AM4,Motherboard,15,0,0,0
+13,Motherboard B450M AM4 mATX,Motherboard,4,0,0,0
+18,Motherboard B550M Steel Legend,Motherboard,9,0,0,0
+12,Motherboard B660M DS3H DDR4,Motherboard,2,8,5,15120000
+17,Motherboard H510M-H V2 LGA1200,Motherboard,12,0,0,0
+11,Motherboard H610M LGA1700 DDR4,Motherboard,14,0,0,0
+19,Motherboard LGA1155 H61 Standard,Motherboard,5,0,0,0
+15,Motherboard X570 Gaming Plus,Motherboard,7,0,0,0
+14,Motherboard Z690 Aorus Elite,Motherboard,6,0,0,0
+20,Motherboard Z790 WiFi DDR5,Motherboard,4,0,0,0
+115,Mouse Gaming RGB 7 Button,Mouse Gaming,35,0,0,0
+117,Mouse Optik USB Standar,Mouse Standar,40,0,0,0
+116,Mouse Wireless Silent Click,Mouse Gaming,25,0,0,0
+147,Mousepad Gaming Extended 80x30,Peralatan Servis & Obeng,40,0,0,0
+146,Optical Drive DVD-RW External,Mousepad Gaming,6,0,0,0
+145,PCI-E Riser Card for Mining,Optical Drive (DVD-RW),8,0,0,0
+89,Power Supply 1000W 80+ Platinum,Power Supply (PSU),0,2,2,5700000
+85,Power Supply 450W 80+ Bronze,Power Supply (PSU),14,0,0,0
+81,Power Supply 500W 80+ Bronze,Power Supply (PSU),19,0,0,0
+90,Power Supply 550W 80+ Bronze,Power Supply (PSU),13,0,0,0
+82,Power Supply 600W 80+ White,Power Supply (PSU),15,0,0,0
+87,Power Supply 650W 80+ Bronze,Power Supply (PSU),12,0,0,0
+83,Power Supply 750W 80+ Gold Fully Modular,Power Supply (PSU),10,0,0,0
+86,Power Supply 850W 80+ Gold ATX 3.0,Power Supply (PSU),6,0,0,0
+88,Power Supply Standard 400W,Power Supply (PSU),10,0,0,0
+84,Power Supply Standard 500W OEM,Power Supply (PSU),8,0,0,0
+37,RAM Laptop 16GB DDR4 3200MHz,RAM / Memory Laptop,16,0,0,0
+32,RAM Laptop 16GB DDR5 4800MHz,RAM / Memory Laptop,7,5,5,4750000
+36,RAM Laptop 2GB DDR3 1333MHz,RAM / Memory Laptop,15,0,0,0
+35,RAM Laptop 32GB DDR5 5200MHz,RAM / Memory Laptop,5,0,0,0
+38,RAM Laptop 4GB DDR3 1600MHz,RAM / Memory Laptop,11,0,0,0
+33,RAM Laptop 4GB DDR4 2666MHz,RAM / Memory Laptop,20,0,0,0
+40,RAM Laptop 64GB (2x32) DDR5,RAM / Memory Laptop,0,2,1,7000160
+34,RAM Laptop 8GB DDR3L 1600MHz,RAM / Memory Laptop,9,0,0,0
+31,RAM Laptop 8GB DDR4 3200MHz,RAM / Memory Laptop,25,0,0,0
+39,RAM Laptop 8GB DDR5 4800MHz,RAM / Memory Laptop,13,0,0,0
+24,RAM PC 16GB (2x8) RGB DDR4 3600MHz,RAM / Memory PC,15,0,0,0
+29,RAM PC 16GB DDR3 1866MHz Gaming,RAM / Memory PC,7,0,0,0
+22,RAM PC 16GB DDR4 3200MHz,RAM / Memory PC,30,0,0,0
+25,RAM PC 32GB (2x16) DDR5 5600MHz,RAM / Memory PC,8,0,0,0
+27,RAM PC 32GB DDR4 3200MHz Single,RAM / Memory PC,11,0,0,0
+26,RAM PC 4GB DDR3 1333MHz,RAM / Memory PC,6,4,3,480000
+30,RAM PC 64GB (2x32) DDR5 6000MHz,RAM / Memory PC,3,0,0,0
+23,RAM PC 8GB DDR3 1600MHz,RAM / Memory PC,18,0,0,0
+21,RAM PC 8GB DDR4 3200MHz,RAM / Memory PC,45,0,0,0
+28,RAM PC 8GB DDR5 4800MHz,RAM / Memory PC,13,1,1,520000
+128,SSD Eksternal Portable 500GB,External SSD,10,0,0,0
+65,SSD NVMe M.2 128GB Gen3,Solid State Drive (SSD NVMe),6,0,0,0
+69,SSD NVMe M.2 1TB Gen3,Solid State Drive (SSD NVMe),22,0,0,0
+63,SSD NVMe M.2 1TB Gen4 High Speed,Solid State Drive (SSD NVMe),20,0,0,0
+61,SSD NVMe M.2 256GB Gen3,Solid State Drive (SSD NVMe),28,0,0,0
+68,SSD NVMe M.2 256GB Gen4,Solid State Drive (SSD NVMe),16,0,0,0
+70,SSD NVMe M.2 2TB Gen3,Solid State Drive (SSD NVMe),9,1,1,2150000
+64,SSD NVMe M.2 2TB Gen4 Pro,Solid State Drive (SSD NVMe),8,0,0,0
+67,SSD NVMe M.2 4TB Gen4 Enterprise,Solid State Drive (SSD NVMe),3,0,0,0
+66,SSD NVMe M.2 500GB Gen4 Heatsink,Solid State Drive (SSD NVMe),14,0,0,0
+62,SSD NVMe M.2 512GB Gen3,Solid State Drive (SSD NVMe),33,0,0,0
+58,"SSD SATA 120GB 2.5""",Solid State Drive (SSD SATA),20,0,0,0
+51,"SSD SATA 128GB 2.5""",Solid State Drive (SSD SATA),35,0,0,0
+54,"SSD SATA 1TB 2.5""",Solid State Drive (SSD SATA),15,0,0,0
+52,"SSD SATA 256GB 2.5""",Solid State Drive (SSD SATA),40,0,0,0
+60,SSD SATA 256GB Ruggedized,Solid State Drive (SSD SATA),9,1,1,390000
+56,"SSD SATA 2TB 2.5"" High Capacity",Solid State Drive (SSD SATA),4,0,0,0
+59,"SSD SATA 480GB 2.5""",Solid State Drive (SSD SATA),18,0,0,0
+53,"SSD SATA 512GB 2.5""",Solid State Drive (SSD SATA),25,0,0,0
+55,"SSD SATA 60GB 2.5"" Budget",Solid State Drive (SSD SATA),7,0,0,0
+57,SSD mSATA 128GB Mini,Solid State Drive (SSD SATA),9,0,0,0
+148,Set Obeng Servis Elektronik 32 in 1,Cleaning Kit Laptop/PC,20,0,0,0
+122,Speaker Multimedia Aktif 2.0,Speaker Eksternal,12,0,0,0
+153,Stabilizer Voltase Matsuyama 500VA,Tas Laptop / Backpack,6,0,0,0
+154,"Tas Laptop Backpack Ransel 15.6""",Tas Laptop / Backpack,22,0,0,0
+135,Thermal Paste Jar Kecil 10g,Thermal Paste / Pendingin,40,0,0,0
+152,UPS ICA 600VA Backup Power,Stabilizer Voltase,5,0,0,0
+144,USB Hub 4 Port 3.0 High Speed,PCI-E Card / Riser,30,0,0,0
+73,VGA AMD Radeon RX 580 8GB,Graphics Card (GPU),12,0,0,0
+77,VGA AMD Radeon RX 6600 8GB,Graphics Card (GPU),9,0,0,0
+80,VGA AMD Radeon RX 7900 XTX,Graphics Card (GPU),2,0,0,0
+75,VGA NVIDIA GT 730 2GB DDR3,Graphics Card (GPU),15,0,0,0
+78,VGA NVIDIA GTX 1050 Ti 4GB,Graphics Card (GPU),6,0,0,0
+71,VGA NVIDIA GTX 1650 4GB GDDR6,Graphics Card (GPU),10,0,0,0
+72,VGA NVIDIA RTX 3060 12GB,Graphics Card (GPU),8,0,0,0
+79,VGA NVIDIA RTX 3070 8GB,Graphics Card (GPU),5,0,0,0
+74,VGA NVIDIA RTX 4060 8GB OC,Graphics Card (GPU),7,0,0,0
+76,VGA NVIDIA RTX 4070 Ti 12GB,Graphics Card (GPU),3,0,0,0
+121,Webcam HD 1080p with Mic,Webcam,14,0,0,0
+151,WiFi Adapter USB 150Mbps,UPS (Uninterruptible Power Supply),25,0,0,0
